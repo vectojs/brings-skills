@@ -1,0 +1,4 @@
+interface:
+  display_name: "Brings Design Workflow"
+  short_description: "Safely inspect local Brings documents"
+  default_prompt: "Use $brings-design-workflow to inspect a local Brings design document before changing it."
