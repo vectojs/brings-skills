@@ -1,0 +1,16 @@
+name: Skill problem
+description: Report an incorrect, unsafe, or undiscoverable Brings Skill
+labels: [bug]
+body:
+  - type: textarea
+    id: scenario
+    attributes:
+      label: Agent scenario and observed behavior
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected safe behavior
+    validations:
+      required: true
