@@ -1,0 +1,16 @@
+name: Skill proposal
+description: Propose a reusable Brings Agent workflow
+labels: [enhancement]
+body:
+  - type: textarea
+    id: trigger
+    attributes:
+      label: When should an Agent use this Skill?
+    validations:
+      required: true
+  - type: textarea
+    id: verification
+    attributes:
+      label: How will the guidance be verified?
+    validations:
+      required: true
